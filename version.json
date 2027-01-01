@@ -1,7 +1,1 @@
-{
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://raw.githubusercontent.com/azal307mm/barra-al-salfah/main/Barra-Al-Salfah-1.3.apk",
-  "notesAr": "انترو ذهبي سينمائي جديد لـ MORVAK Studios بصوت سينمائي (ضربة عميقة هادية ولمعة) يفتح اللعبة بدل مشهد الشاطئ الليلي وأصوات الموج.",
-  "notesEn": "A new cinematic golden MORVAK Studios intro with a cinematic sound (a soft deep hit and a shimmer) now opens the game, replacing the night beach scene and its wave sounds."
-}
+{"apkUrl":"https://raw.githubusercontent.com/azal307mm/barra-al-salfah/main/Barra-Al-Salfah-2.0.apk","notesAr":"أول تحديث في 2027! ترتيب لعب جديد: موضوع السالفة ثم إعدادات القيم ثم أسماء اللاعبين (تبقى محفوظة ومربعاتها فاضية)، طريقة لعب بالرسم على لوحة وحدة، خيارات الجولة: المضيّع وأكثر من واحد برا السالفة والساكت، نقاط 100، وحصيلة الليلة بعد كل 3 أقيام. شلنا مربعات صور اللاعبين وخيار وقت الأسئلة، وشاشة اللي برا ما عادت حمراء، والوضع الفاتح بدرجات الأزرق والبرتقالي والعنابي مع بقاء الوضع المظلم.","notesEn":"First update of 2027! A new game flow: topic first, then game settings, then player names (kept between games, boxes start empty), a drawing mode on one shared board, round options (The Lost One, more than one outsider, The Silent One), 100-point scoring, and Tonight's summary after every 3 games. Player picture squares and the question timer option are gone, the outsider's screen no longer turns red, and light mode wears blue, orange and burgundy shades while dark mode stays.","versionCode":5,"versionName":"2.0"}
